@@ -1,0 +1,1 @@
+module.exports={content:["./src/**/*.{js,jsx}"],theme:{extend:{colors:{ink:"#16243a",mint:"#f1f6f9",amber:"#e8a317",brand:"#0f766e"}}},plugins:[]};
