@@ -2,7 +2,7 @@
 IT 415 Final Project · DNSC Institute of Computing · BSIT 4E
 Team: Frank Jay Rato, Antonio Sargado Jr., Ronian Dave P. Tolentino
 
-**Live:** `<paste Vercel URL>` · **Repo:** https://github.com/Ronzdave/SkillSwap
+**Live:** `<paste Vercel URL>` · **Repo:** https://github.com/sargadoantonio-commits/SkillSwap
 
 ## Problem
 Students have skills to share but no structured, free way to trade them with peers; paid courses are costly and tutorials are impersonal.
